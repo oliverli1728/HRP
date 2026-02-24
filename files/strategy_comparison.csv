@@ -1,0 +1,6 @@
+,Total Return,Annualized Return,Annualized Volatility,Sharpe Ratio,Sortino Ratio,Max Drawdown,Calmar Ratio,VaR (95%),CVaR (95%),Hit Rate,Skewness,Kurtosis,Daily Observations,Years
+HRP+Hedged (Ours),11.37%,5.53%,10.95%,0.136,0.014,-16.63%,0.333,-0.0117,-0.0140,50.40%,0.060,0.022,504,2.0
+Standard HRP,13.59%,6.58%,8.48%,0.263,0.028,-8.64%,0.762,-0.0089,-0.0106,52.58%,-0.051,-0.205,504,2.0
+Equal Weight,12.91%,6.26%,18.13%,0.177,0.019,-29.30%,0.214,-0.0181,-0.0221,51.59%,0.107,-0.034,504,2.0
+Inverse Variance,13.09%,6.34%,9.66%,0.219,0.023,-13.57%,0.467,-0.0102,-0.0123,50.99%,0.026,0.022,504,2.0
+Min Variance (Markowitz),9.81%,4.79%,8.19%,0.063,0.007,-7.41%,0.646,-0.0086,-0.0102,52.18%,-0.063,-0.329,504,2.0

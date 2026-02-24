@@ -1,0 +1,11 @@
+Ticker,Asset Class,Weight,Conviction,Net Delta,Hedge Ratio,Hedge Cost (bps/yr),Hedged
+MARA,us_equity,7.32%,1.00,3.2,0.53%,1731,Y
+PLTR,us_equity,1.26%,0.97,9.4,3.13%,559,Y
+T,us_equity,4.35%,0.95,0.6,0.30%,986,Y
+GLD,commodity,15.00%,0.90,0.2,0.15%,510,Y
+SLV,commodity,0.68%,0.89,-27.4,27.41%,373,Y
+TLT,fixed_income,67.45%,0.89,-0.2,0.23%,262,Y
+RIVN,us_equity,2.00%,0.86,4300.0,100.00%,0,N
+EWZ,intl_equity,0.20%,0.84,-32.5,16.26%,259,Y
+SOFI,us_equity,1.37%,0.69,-11.6,2.91%,971,Y
+INTC,us_equity,0.36%,0.66,7.0,7.02%,1996,Y
